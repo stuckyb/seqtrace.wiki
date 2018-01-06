@@ -1,6 +1,10 @@
 # Installation instructions
 
-SeqTrace is easy to install on all popular operating systems. On Linux and Windows, installing SeqTrace typically requires nothing more than downloading the appropriate package and unzipping the archive. Installing SeqTrace on OSX requires a bit more effort, but is still straightforward. This document contains detailed installation instructions for all three operating systems. * GNU/Linux * Windows * OSX
+SeqTrace is easy to install on all popular operating systems. On Linux and Windows, installing SeqTrace typically requires nothing more than downloading the appropriate package and unzipping the archive. Installing SeqTrace on OSX requires a bit more effort, but is still straightforward. This document contains detailed installation instructions for all three operating systems.
+
+ * GNU/Linux
+ * Windows
+ * OSX
 
 SeqTrace includes a very fast pairwise alignment module written in C, but you must compile it for your hardware in order to use it. If you would like to read more about this, check out the advanced installation instructions.
 
