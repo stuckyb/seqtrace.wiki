@@ -6,7 +6,7 @@ SeqTrace is designed to provide a user-friendly, graphical environment for effic
 
 SeqTrace is entirely focused on processing sequencing files. Thus, it does not do analyses such as multiple alignment or phylogenetic inference. There is already plenty of good software for those tasks!
 
-SeqTrace is best suited for sequencing projects that are primarily aimed at generating high quality sequences of one or more gene fragments (that is, single PCR products). This sort of sequencing is common, for example, in phylogenetic studies or DNA barcoding efforts. SeqTrace does not do sequence assembly, so projects that require building contigs and assembling overlapping reads will probably want to use other software. Such projects have largely moved to "next generation" sequencing technologies, anyway.
+SeqTrace is best suited for sequencing projects that are primarily aimed at generating high quality sequences of one or more gene fragments (that is, single PCR products). This sort of sequencing is common, for example, in small-scale phylogenetic studies or DNA barcoding efforts. SeqTrace does not do sequence assembly, so projects that require building contigs and assembling overlapping reads will probably want to use other software. Such projects have largely moved to "next generation" sequencing technologies, anyway.
 
 ## Where SeqTrace came from
 
