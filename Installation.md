@@ -62,15 +62,26 @@ SeqTrace requires a Python interpreter and the GTK+ library in order to run. OSX
 
 2. Install MacPorts (and possibly X11): Next, you will need to make sure that you have the X11 windowing system and MacPorts installed. X11 provides a standard UNIX windowing environment for SeqTrace, and MacPorts provides an easy way to get the GTK+ libraries for X11 on your system. On recent versions of OSX, X11 is installed by default, but not MacPorts, so you will need to download and install the MacPorts installer.
 
-3. Install GTK+ and PyGTK: Now, start a terminal window and run the following commands. sudo port install py27-pygtk sudo port select python python27
+3. Install GTK+ and PyGTK: Now, start a terminal window and run the following commands.
+```
+$ sudo port install py27-pygtk
+$ sudo port select python python27
+```
 
 The first command installs GTK+ and PyGTK along with any required dependencies, including the MacPorts version of Python 2.7. This will take a few minutes to complete. The second command tells your computer to use the newly-installed version of Python.
 
-4. Run SeqTrace: To run SeqTrace, run the following command, replacing "/path/to/seqtrace" with the location of SeqTrace on your system. python /path/to/seqtrace/seqtrace.py
+4. Run SeqTrace: To run SeqTrace, run the following command, replacing `/path/to/seqtrace` with the location of SeqTrace on your system.
+```
+$ python /path/to/seqtrace/seqtrace.py
+```
 
 That is all that is required to get SeqTrace running. OSX should automatically launch X11 when you start SeqTrace. If not, try exiting the terminal and opening a new terminal window, then run SeqTrace.
 
-5. Install GTK+ themes (optional): If you would like SeqTrace to have a "prettier" look in X11, you can also use MacPorts to install GTK2 engines and themes. For example, one of the OSX screenshots of SeqTrace features the "Clearlooks" theme. The following commands will let you choose a different theme for GTK+. sudo port install gnome-themes sudo port install gtk-theme-switch switch2
+5. Install GTK+ themes (optional): If you would like SeqTrace to have a "prettier" look in X11, you can also use MacPorts to install GTK2 engines and themes. For example, one of the OSX screenshots of SeqTrace features the "Clearlooks" theme. The following commands will let you choose a different theme for GTK+.
+```
+sudo port install gnome-themes
+sudo port install gtk-theme-switch switch2
+```
 
-6. Update seqtrace.py (optional): If you would like to run seqtrace.py directly (that is, without explicitly calling the Python interpreter), you can easily do so by editing the first line of seqtrace.py to reflect the location of the MacPorts installation of Python. In the terminal, run the command "which python", then copy the output and use it to replace everything after "#!" in the first line of seqtrace.py.
+6. Update seqtrace.py (optional): If you would like to run seqtrace.py directly (that is, without explicitly calling the Python interpreter), you can easily do so by editing the first line of seqtrace.py to reflect the location of the MacPorts installation of Python. In the terminal, run the command `which python`, then copy the output and use it to replace everything after `#!` in the first line of seqtrace.py.
 
