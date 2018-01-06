@@ -10,7 +10,7 @@ SeqTrace is best suited for sequencing projects that are primarily aimed at gene
 
 ## Where SeqTrace came from
 
-SeqTrace is developed by Brian J. Stucky, currently a graduate student in the [Guralnick Lab](http://sites.google.com/site/robgur/) of the [Department of Ecology and Evolutionary Biology](http://ebio.colorado.edu/) at the [University of Colorado, Boulder](http://www.colorado.edu/). I first started developing SeqTrace because it was something I needed for my own research. I couldn't find any free software tools that quite matched what I was looking for, and I was unwilling to pay for proprietary solutions, so I began working on what eventually became SeqTrace. After I finished implementing the basic functionality that I needed, I decided to continue developing the software with the hope that someone else might also find it useful.
+SeqTrace is developed by Brian J. Stucky, currently a postdoctoral researcher in the [Guralnick Lab](http://sites.google.com/site/robgur/) at the [Florida Museum of Natural History](https://www.floridamuseum.ufl.edu/). I first started developing SeqTrace when I was a graduate student in the [Department of Ecology and Evolutionary Biology](http://ebio.colorado.edu/) at the [University of Colorado, Boulder](http://www.colorado.edu/) because it was something I needed for my own research. I couldn't find any free software tools that quite matched what I was looking for, and I was unwilling to pay for proprietary solutions, so I began working on what eventually became SeqTrace. After I finished implementing the basic functionality that I needed, I decided to continue developing the software with the hope that someone else might also find it useful.
 
 If you have used SeqTrace for your research, have suggestions for improvement, or think you have found a bug, I would be happy to hear from you. You can reach me at stuckyb AT colorado DOT edu. SeqTrace is developed in my spare time, which is something I don't usually have much of, so I can't make any promises about when new versions of the software will be released, but I will try to fix any bugs as quickly as I can.
 
@@ -18,7 +18,7 @@ If you have used SeqTrace for your research, have suggestions for improvement, o
 
 If you happen to use SeqTrace for published research and would like to mention it in your methods, please use the following citation.
 
-Stucky, B.J. 2012\. [SeqTrace: A Graphical Tool for Rapidly Processing DNA Sequencing Chromatograms](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3413935/). _Journal of Biomolecular Techniques_ 23: 90-93.
+Stucky, B.J. 2012\. [SeqTrace: A Graphical Tool for Rapidly Processing DNA Sequencing Chromatograms](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3413935/). _Journal of Biomolecular Techniques_ 23: 90-93. doi: [10.7171/jbt.12-2303-004](https://dx.doi.org/10.7171%2Fjbt.12-2303-004)
 
 Thank you!
 
