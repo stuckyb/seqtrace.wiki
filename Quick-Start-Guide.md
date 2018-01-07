@@ -18,6 +18,7 @@ From the trace view window, you can:
 * edit the called DNA bases
 * export the DNA sequence to other file formats, such as FASTA.
 
+![A simple view of SeqTrace's trace view window.](images/traceview_window-simple.png)
 ![http://seqtrace.googlecode.com/svn/wiki/images/traceview_window-simple.png](http://seqtrace.googlecode.com/svn/wiki/images/traceview_window-simple.png)
 
 The key components of the trace view window are numbered in the image above.
