@@ -4,7 +4,7 @@ To get started with SeqTrace, I recommend that you first read the quick start gu
 
 ## Table of contents
 
-   * Quick start guide
+   * [Quick start guide](Quick-Start-Guide.md)
    * About SeqTrace
    * Installing SeqTrace
        * Basic installation instructions
