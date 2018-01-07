@@ -4,15 +4,15 @@ To get started with SeqTrace, I recommend that you first read the quick start gu
 
 ## Table of contents
 
-   * [Quick start guide](Quick-Start-Guide.md)
-   * About SeqTrace
+   * [Quick start guide](Quick-Start-Guide)
+   * [About SeqTrace](About)
    * Installing SeqTrace
-       * Basic installation instructions
-       * Advanced installation topics
+       * [Basic installation instructions](Installation)
+       * [Advanced installation topics](Advanced-Installation-Topics)
    * Using SeqTrace
-       * Working with SeqTrace projects
-       * Using the trace view window
-       * How SeqTrace's consensus algorithms work
-   * Frequently asked questions
-   * Screenshots
-   * Release history
+       * [Working with SeqTrace projects](Working-With-Projects)
+       * [Using the trace view window](Trace-View-Window)
+       * [How SeqTrace's consensus algorithms work](Consensus-Construction)
+   * [Frequently asked questions](FAQ)
+   * [Screenshots](Screenshots)
+   * [Release history](Release-History)
