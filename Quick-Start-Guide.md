@@ -4,9 +4,9 @@ This document provides a streamlined introduction to using SeqTrace. For a more 
 
 ## Installing SeqTrace
 
-Obviously, you will need to install SeqTrace first. This is usually a simple process that might not involve much more than downloading the latest SeqTrace release and uncompressing the archive, depending on your system. See the installation guide for details and follow the instructions for your operating system.
+Obviously, you will need to install SeqTrace first. This is usually a simple process that might not involve much more than downloading the latest SeqTrace release and uncompressing the archive, depending on your system. See the [installation guide](Installation) for details and follow the instructions for your operating system.
 
-Some users will be interested in improving SeqTrace's performance or running SeqTrace's unit tests; these topics are covered in the advanced installation instructions. Most users will not need to worry about these more complicated tasks.
+Some users will be interested in improving SeqTrace's performance or running SeqTrace's unit tests; these topics are covered in the [advanced installation instructions](Advanced-Installation-Topics). Most users will not need to worry about these more complicated tasks.
 
 ## Viewing sequencing trace files
 
@@ -26,7 +26,7 @@ The key components of the trace view window are numbered in the image above.
 1. "raw" sequence: The unmodified DNA sequence as identified by the base caller and stored in the trace file. You can click on any base to make the chromatogram view jump to the corresponding peak.
 1. working sequence: This is the sequence after the removal of low-quality base calls, end trimming, and any other user edits. You can select one or more bases on the working sequence and edit them directly.
 
-For more information about the trace view window, see the detailed explanation of its features and controls.
+For more information about the trace view window, see the [detailed explanation](Trace-View-Window) of its features and controls.
 
 ## Working with SeqTrace projects
 
@@ -41,5 +41,5 @@ Using a SeqTrace project typically involves the following steps.
 1. Process all trace files in the project.
 1. Export the resulting finished sequences.
 
-This is too much to cover in this brief quick start guide, so please see the complete project documentation for more information.
+This is too much to cover in this brief quick start guide, so please see the complete [SeqTrace project documentation](Working-With-Projects) for more information.
 
