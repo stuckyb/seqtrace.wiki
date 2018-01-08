@@ -10,11 +10,11 @@ XUbuntu 11.10
 
 Ubuntu 11.04
 
-http://seqtrace.googlecode.com/svn/wiki/images/screenshot-Ubuntu_11.04.png'>http://seqtrace.googlecode.com/svn/wiki/images/screenshot-Ubuntu_11.04.png' width='440' />
+<a href="images/screenshot-Ubuntu_11.04.png"><img alt="SeqTrace running on Ubuntu 11.04." src="images/screenshot-Ubuntu_11.04.png" width=600 /></a>
 
 Linux Mint 12
 
-http://seqtrace.googlecode.com/svn/wiki/images/screenshot-LinuxMint_12.png'>http://seqtrace.googlecode.com/svn/wiki/images/screenshot-LinuxMint_12.png' width='440' />
+<a href="images/screenshot-LinuxMint_12.png"><img alt="SeqTrace running on Linux Mint 12." src="images/screenshot-LinuxMint_12.png" width=600 /></a>
 
 ## Windows
 
