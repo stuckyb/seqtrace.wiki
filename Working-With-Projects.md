@@ -17,7 +17,7 @@ This document discusses each of these steps in detail. Note: SeqTrace can only h
 
 From the main SeqTrace window, select "New project.." from the "File" menu, or click the corresponding toolbar button. SeqTrace will then display the project settings window for the new project.
 
-![http://seqtrace.googlecode.com/svn/wiki/images/project_settings-1.png](http://seqtrace.googlecode.com/svn/wiki/images/project_settings-1.png)
+![SeqTrace's project trace file settings.](images/project_settings-1.png)
 
 There are two pieces of information that are important for setting up the new project, indicated by the numbered circles in the image above.
 
@@ -30,7 +30,7 @@ For now, you can just accept the default values for the other project settings.
 
 Adding files to the project is simple. Select "Add trace file(s)..." from the "Traces" menu, or click the corresponding toolbar button, then select the sequencing trace files you want to add. You can also remove trace files from the project by selecting the file or files you want to remove in the project window, then choosing "Remove selected trace file(s)" from the "Traces" menu.
 
-![http://seqtrace.googlecode.com/svn/wiki/images/project_window-1.png](http://seqtrace.googlecode.com/svn/wiki/images/project_window-1.png)
+![SeqTrace's main project window.](images/project_window-1.png)
 
 The image above shows the main SeqTrace window after adding several trace files to a new project. Each of the columns in the list of trace files, numbered in the image above, is explained below.
 1. This column contains the file name or group name (explained in the next section). Note that you can click on the column heading of this or any other column to sort the file list by that column.
@@ -42,7 +42,7 @@ The image above shows the main SeqTrace window after adding several trace files 
 
 If you correctly set the forward and reverse search strings in the project settings, SeqTrace will automatically identify the direction of the sequencing reads when you add files to the project. If not, you can open the project settings (File -> Project settings...), set the correct search strings, then have SeqTrace re-identify forward and reverse files (Traces -> Find and mark forward/reverse).
 
-An arrow next to the trace file's name indicates whether SeqTrace thinks the file is a forward or reverse sequencing read. A right-pointing blue arrow (![http://seqtrace.googlecode.com/svn/wiki/images/forward_arrow.png](http://seqtrace.googlecode.com/svn/wiki/images/forward_arrow.png)) identifies a forward sequence; a left-pointing orange arrow (![http://seqtrace.googlecode.com/svn/wiki/images/reverse_arrow.png](http://seqtrace.googlecode.com/svn/wiki/images/reverse_arrow.png)) identifies a reverse sequence.
+An arrow next to the trace file's name indicates whether SeqTrace thinks the file is a forward or reverse sequencing read. A right-pointing blue arrow (![The forward trace indicator arrow.](images/forward_arrow.png)) identifies a forward sequence; a left-pointing orange arrow (![The reverse trace indicator arrow.](images/reverse_arrow.png)) identifies a reverse sequence.
 
 You can also manually specify whether a trace file is a forward or reverse read. Clicking on the indicator arrow next to the trace file name will toggle the arrow's direction and whether the sequence is treated as a forward or reverse sequencing read.
 
@@ -50,7 +50,7 @@ Next, you can group together matching forward and reverse trace files (that is, 
 
 To manually group matching forward and reverse files together, first select the two files you want to group. You can do this by holding down the CTRL key while clicking on the file names. Then, choose "Group selected forward/reverse files" from the "Traces" menu. You will then be prompted to provide a name for the new group.
 
-![http://seqtrace.googlecode.com/svn/wiki/images/project_window-2.png](http://seqtrace.googlecode.com/svn/wiki/images/project_window-2.png)
+![A SeqTrace project after grouping forward and reverse trace files.](images/project_window-2.png)
 
 The image above shows the same project illustrated previously after grouping together matching forward and reverse trace files. The bottom two groups are expanded to show their file names.
 
@@ -62,7 +62,7 @@ Sequence traces that are identified as reverse reads will automatically be rever
 
 After inspecting several of the files in your project, you might want to adjust the settings that SeqTrace uses to generate finished sequences from the trace files. Select "Project settings..." from the "File" menu or click the settings toolbar button to open the project settings window.
 
-![http://seqtrace.googlecode.com/svn/wiki/images/project_settings-2.png](http://seqtrace.googlecode.com/svn/wiki/images/project_settings-2.png)
+![SeqTrace's project settings for generating finished sequences.](images/project_settings-2.png)
 
 There are four settings that control how SeqTrace generates finished sequences from the "raw" base call reads in a trace file.
 
