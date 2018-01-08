@@ -1,6 +1,6 @@
 # Getting started with SeqTrace
 
-This document provides a streamlined introduction to using SeqTrace. For a more in-depth discussion of SeqTrace and its features, see the "Using SeqTrace" wiki pages.
+This document provides a streamlined introduction to using SeqTrace. For a more in-depth discussion of SeqTrace and its features, browse the [full user documentation](Home).
 
 ## Installing SeqTrace
 
