@@ -26,17 +26,17 @@ Click on any image to see a full size version.
 
 <a href="images/screenshot-win7.png"><img alt="SeqTrace running on Windows 7." src="images/screenshot-win7.png" width=500 /></a>
 
-## OSX
+## macOS
 
-OSX (10.6 "Snow Leopard"), native GTK+
+**macOS 10.6 ("Snow Leopard"), native GTK+**
 
-http://seqtrace.googlecode.com/svn/wiki/images/screenshot-OSX_native.png'>http://seqtrace.googlecode.com/svn/wiki/images/screenshot-OSX_native.png' width='440' />
+<a href="images/screenshot-OSX_native.png"><img alt="SeqTrace running on macOS 10.6 with native GTK+." src="images/screenshot-OSX_native.png" width=500 /></a>
 
-OSX (10.6 "Snow Leopard"), X11, "Raleigh" theme (default)
+**macOS 10.6 ("Snow Leopard"), X11, "Raleigh" theme (default)**
 
-http://seqtrace.googlecode.com/svn/wiki/images/screenshot-OSX_X11-Raleigh.png'>http://seqtrace.googlecode.com/svn/wiki/images/screenshot-OSX_X11-Raleigh.png' width='440' />
+<a href="images/screenshot-OSX_X11-Raleigh.png"><img alt="SeqTrace running on macOS 10.6 with X11 and the Raleigh theme." src="images/screenshot-OSX_X11-Raleigh.png" width=500 /></a>
 
-OSX (10.6 "Snow Leopard"), X11, "Clearlooks" theme
+**macOS 10.6 ("Snow Leopard"), X11, "Clearlooks" theme**
 
-http://seqtrace.googlecode.com/svn/wiki/images/screenshot-OSX_X11-Clearlooks.png'>http://seqtrace.googlecode.com/svn/wiki/images/screenshot-OSX_X11-Clearlooks.png' width='440' />
+<a href="images/screenshot-OSX_X11-Clearlooks.png"><img alt="SeqTrace running on macOS 10.6 with X11 and the Clearlooks theme." src="images/screenshot-OSX_X11-Clearlooks.png" width=500 /></a>
 
