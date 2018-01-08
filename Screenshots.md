@@ -6,6 +6,7 @@ Click on any image to see a full size version.
 
 XUbuntu 11.10
 
+![SeqTrace running on XUbuntu 11.10.](images/screenshot-xubuntu.png)
 http://seqtrace.googlecode.com/svn/wiki/images/screenshot-xubuntu.png'>http://seqtrace.googlecode.com/svn/wiki/images/screenshot-xubuntu-small.png' />
 
 Ubuntu 11.04
