@@ -6,7 +6,7 @@ SeqTrace is easy to install on all popular operating systems. On Linux and Windo
  * [Windows](#windows)
  * [macOS](#macos)
 
-SeqTrace includes a very fast pairwise alignment module written in C, but you must compile it for your hardware in order to use it. If you would like to read more about this, check out the advanced installation instructions.
+SeqTrace includes a very fast pairwise alignment module written in C, but you must compile it for your hardware in order to use it. If you would like to read more about this, check out the [advanced installation instructions](Advanced-Installation-Topics).
 
 ## General requirements
 
