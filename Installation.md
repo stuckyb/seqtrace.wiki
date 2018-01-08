@@ -1,10 +1,10 @@
 # Installation instructions
 
-SeqTrace is easy to install on all popular operating systems. On Linux and Windows, installing SeqTrace typically requires nothing more than downloading the appropriate package and unzipping the archive. Installing SeqTrace on OSX requires a bit more effort, but is still straightforward. This document contains detailed installation instructions for all three operating systems.
+SeqTrace is easy to install on all popular operating systems. On Linux and Windows, installing SeqTrace typically requires nothing more than downloading the appropriate package and unzipping the archive. Installing SeqTrace on macOS requires a bit more effort, but is still straightforward. This document contains detailed installation instructions for all three operating systems.
 
- * GNU/Linux
- * Windows
- * OSX
+ * [GNU/Linux](#gnulinux)
+ * [Windows](#windows)
+ * [macOS](#macos)
 
 SeqTrace includes a very fast pairwise alignment module written in C, but you must compile it for your hardware in order to use it. If you would like to read more about this, check out the advanced installation instructions.
 
@@ -42,25 +42,25 @@ SeqTrace requires the Python runtime environment and the GTK+ library to run pro
 
 3. Run SeqTrace: That's it! To run SeqTrace, you can either double click seqtrace.py in Windows Explorer, or run seqtrace.py from a command prompt.
 
-## OSX
+## macOS
 
-SeqTrace requires a Python interpreter and the GTK+ library in order to run. OSX includes Python, but not GTK+, so at a minimum, you will need to install the GTK+ environment before you can use SeqTrace. There are two ways to get GTK+ running on OSX. One option is to use the X11 windowing system, and the other is to use the native GTK+ for OSX. Both options work well, but in my (very) informal testing, the SeqTrace interface seemed slightly more responsive running through X11. Using native GTK+ is currently the quickest and easiest way to get SeqTrace running, however. Instructions for both approaches are provided here.
+SeqTrace requires a Python interpreter and the GTK+ library in order to run. macOS includes Python, but not GTK+, so at a minimum, you will need to install the GTK+ environment before you can use SeqTrace. There are two ways to get GTK+ running on macOS. One option is to use the X11 windowing system, and the other is to use the native GTK+ for macOS. Both options work well, but in my (very) informal testing, the SeqTrace interface seemed slightly more responsive running through X11. Using native GTK+ is currently the quickest and easiest way to get SeqTrace running, however. Instructions for both approaches are provided here.
 
 0. Download SeqTrace: Either way, you should first download the SeqTrace archive file and extract the contents wherever you would like to have SeqTrace located on your system.
 
 ### running SeqTrace with native GTK+
 
-1. Install the latest Python (optional): OSX comes with Python pre-installed, but the included version is usually somewhat outdated. If you are running a recent version of OSX, though, the Python that it came with will probably work just fine. However, you can easily download the latest OSX Python installer and install it, which will ensure that you are running a recent release of Python. Be sure to download the 2.7 series of Python, not the 3.x series.
+1. Install the latest Python (optional): macOS comes with Python pre-installed, but the included version is usually somewhat outdated. If you are running a recent version of macOS, though, the Python that it came with will probably work just fine. However, you can easily download the latest macOS Python installer and install it, which will ensure that you are running a recent release of Python. Be sure to download the 2.7 series of Python, not the 3.x series.
 
-2. Install GTK+ and PyGTK: Next, you will need to install the GTK+ libraries. Thanks to a package maintained by Anders Björklund, this is now very easy. Download the PyGTK package for OSX and install it on your system.
+2. Install GTK+ and PyGTK: Next, you will need to install the GTK+ libraries. Thanks to a package maintained by Anders Björklund, this is now very easy. Download the PyGTK package for macOS and install it on your system.
 
 3. Run SeqTrace: That's it! To launch SeqTrace, run seqtrace.py from a terminal window.
 
 ### running SeqTrace with X11
 
-1. Install Xcode: You will need to have Apple's Xcode software development kit installed. For OSX 10.7 ("Lion") you can install it through the "App Store", for previous versions of OSX you can find it on the installation DVD or the Apple Developer website.
+1. Install Xcode: You will need to have Apple's Xcode software development kit installed. For macOS 10.7 ("Lion") you can install it through the "App Store", for previous versions of macOS you can find it on the installation DVD or the Apple Developer website.
 
-2. Install MacPorts (and possibly X11): Next, you will need to make sure that you have the X11 windowing system and MacPorts installed. X11 provides a standard UNIX windowing environment for SeqTrace, and MacPorts provides an easy way to get the GTK+ libraries for X11 on your system. On recent versions of OSX, X11 is installed by default, but not MacPorts, so you will need to download and install the MacPorts installer.
+2. Install MacPorts (and possibly X11): Next, you will need to make sure that you have the X11 windowing system and MacPorts installed. X11 provides a standard UNIX windowing environment for SeqTrace, and MacPorts provides an easy way to get the GTK+ libraries for X11 on your system. On recent versions of macOS, X11 is installed by default, but not MacPorts, so you will need to download and install the MacPorts installer.
 
 3. Install GTK+ and PyGTK: Now, start a terminal window and run the following commands.
 ```
@@ -75,9 +75,9 @@ The first command installs GTK+ and PyGTK along with any required dependencies, 
 $ python /path/to/seqtrace/seqtrace.py
 ```
 
-That is all that is required to get SeqTrace running. OSX should automatically launch X11 when you start SeqTrace. If not, try exiting the terminal and opening a new terminal window, then run SeqTrace.
+That is all that is required to get SeqTrace running. macOS should automatically launch X11 when you start SeqTrace. If not, try exiting the terminal and opening a new terminal window, then run SeqTrace.
 
-5. Install GTK+ themes (optional): If you would like SeqTrace to have a "prettier" look in X11, you can also use MacPorts to install GTK2 engines and themes. For example, one of the OSX screenshots of SeqTrace features the "Clearlooks" theme. The following commands will let you choose a different theme for GTK+.
+5. Install GTK+ themes (optional): If you would like SeqTrace to have a "prettier" look in X11, you can also use MacPorts to install GTK2 engines and themes. For example, one of the macOS screenshots of SeqTrace features the "Clearlooks" theme. The following commands will let you choose a different theme for GTK+.
 ```
 sudo port install gnome-themes
 sudo port install gtk-theme-switch switch2
