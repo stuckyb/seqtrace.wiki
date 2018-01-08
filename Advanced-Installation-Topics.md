@@ -1,6 +1,6 @@
 # Advanced installation topics
 
-The basic installation guide is all that most users will need to quickly get SeqTrace up and running. This document covers more advanced installation instructions for users who want the performance boost of SeqTrace's C pairwise alignment code or who want to run SeqTrace's unit tests.
+The [basic installation guide](Installation) is all that most users will need to quickly get SeqTrace up and running. This document covers more advanced installation instructions for users who want the performance boost of SeqTrace's C pairwise alignment code or who want to run SeqTrace's unit tests.
 
 ## Using the C sequence alignment module
 
