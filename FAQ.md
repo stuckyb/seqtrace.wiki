@@ -1,7 +1,7 @@
 # Frequently asked questions
 
-1.  My sequencing trace files do not have base call quality scores. Can I still use them in SeqTrace?
-2.  Why can't I adjust the y-axis scale when I'm viewing forward and reverse traces together?
+1.  [My sequencing trace files do not have base call quality scores. Can I still use them in SeqTrace?](#my-sequencing-trace-files-do-not-have-base-call-quality-scores-can-i-still-use-them-in-seqtrace)
+2.  [Why can't I adjust the y-axis scale when I'm viewing forward and reverse traces together?](#why-cant-i-adjust-the-y-axis-scale-when-im-viewing-forward-and-reverse-traces-together)
 
 ## My sequencing trace files do not have base call quality scores. Can I still use them in SeqTrace?
 
