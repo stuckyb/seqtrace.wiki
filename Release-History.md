@@ -8,8 +8,8 @@
 
 Major new features in SeqTrace 0.9.0 include the following.
 
-*   A new algorithm for computing consensus sequences that is based on Bayesian statistical methods. This algorithm produces robust consensus sequences by making full use of the probability information contained in the base call quality scores. It can perform well even when the base call qualities are less than ideal. To learn more, check out the new documentation.
-*   The new consensus algorithm also includes the ability to detect spurious gaps in the forward/reverse trace alignment and remove these positions from the final consensus sequence. The details are covered in the documentation.
+*   A new algorithm for computing consensus sequences that is based on Bayesian statistical methods. This algorithm produces robust consensus sequences by making full use of the probability information contained in the base call quality scores. It can perform well even when the base call qualities are less than ideal. To learn more, check out the [new documentation](Consensus-Construction).
+*   The new consensus algorithm also includes the ability to detect spurious gaps in the forward/reverse trace alignment and remove these positions from the final consensus sequence. The details are covered in the [documentation](Consensus-Construction).
 *   Full support for all [IUPAC nucleotide codes](http://en.wikipedia.org/wiki/Nucleic_acid_notation) in trace files and in sequences. This includes proper handling of ambiguous nucleotide codes by the alignment and consensus algorithms.
 *   You can now specify the PCR primers that were used to amplify the sequenced DNA, and SeqTrace will attempt to align the primers to the sequences and display them in the trace window. This can be very helpful for making a quick visual assessment of your sequencing data.
 *   A new sequence trimming algorithm that allows you to explicitly and automatically trim primer sequences (and any trace data beyond them) from the final consensus sequence.
@@ -45,5 +45,5 @@ This is primarily a bug fix release. This release includes the following bug fix
 
 **February 22, 2012**
 
-**initial release**
+**initial public release**
 
