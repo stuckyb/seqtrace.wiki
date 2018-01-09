@@ -34,9 +34,9 @@ If for some reason you would like to run SeqTrace on Windows using the source pa
 
 SeqTrace requires the Python runtime environment and the GTK+ library to run properly. On Windows, you might need to install one or both of these before installing SeqTrace. Fortunately, both Python and GTK+ are easy to install on Windows. There are many other Windows programs that use Python or GTK+, so it is possible that your Windows environment already includes these packages.
 
-0. Install Python: If your system does not already have Python installed, you will need to download the latest Python 2.7.x installer and install it. Be sure to get the 32-bit version of Python, not the one with "X86-64" in its name. The filename for the installer you want will be "python-2.7.x.msi" or something similar.
+0. Install Python: If your system does not already have Python installed, you will need to [download the latest Python 2.7.x installer](https://www.python.org/downloads/windows/) and install it. Be sure to get the 32-bit version of Python, not the one with "X86-64" in its name. The filename for the installer you want will be "python-2.7.x.msi" or something similar.
 
-1. Install GTK+ and PyGTK: Download the latest release of the PyGTK all-in-one installer for Python 2.7 and install it. At the time of this writing, the latest installer is named pygtk-all-in-one-2.24.1.win32-py2.7.msi.
+1. Install GTK+ and PyGTK: Download the latest release of the PyGTK all-in-one installer for Python 2.7 and install it. At the time of this writing, the latest installer is named [pygtk-all-in-one-2.24.2.win32-py2.7.msi](http://ftp.gnome.org/pub/GNOME/binaries/win32/pygtk/2.24/pygtk-all-in-one-2.24.2.win32-py2.7.msi).
 
 2. Download SeqTrace: Download the [SeqTrace archive file](https://github.com/stuckyb/seqtrace/archive/0.9.0.zip) and extract the contents wherever you would like to have SeqTrace located on your system.
 
