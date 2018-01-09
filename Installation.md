@@ -1,6 +1,6 @@
 # Installation instructions
 
-SeqTrace is easy to install on all popular operating systems. On Linux and Windows, installing SeqTrace typically requires nothing more than downloading the appropriate package and unzipping the archive. Installing SeqTrace on macOS requires a bit more effort, but is still straightforward. This document contains detailed installation instructions for all three operating systems.
+SeqTrace is easy to install on all popular operating systems. On Linux and Windows, installing SeqTrace typically requires nothing more than downloading the appropriate package and unzipping the archive. Installing SeqTrace on macOS requires more effort, but is still straightforward. This document contains detailed installation instructions for all three operating systems.
 
  * [GNU/Linux](#gnulinux)
  * [Windows](#windows)
