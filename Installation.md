@@ -24,7 +24,7 @@ Installing SeqTrace on most GNU/Linux distributions is very simple, because they
 
 I provide a binary executable version of SeqTrace for Windows that does not require installing any additional software.
 
-0. Download SeqTrace: Download the [SeqTrace package for Windows](https://github.com/stuckyb/seqtrace/releases/download/0.9.0/seqtrace-win-0.9.1.zip) and unzip the archive wherever you would like to have SeqTrace located on your system.
+0. Download SeqTrace: Download the [SeqTrace package for Windows](https://github.com/stuckyb/seqtrace/releases/download/0.9.1/seqtrace-win-0.9.1.zip) and unzip the archive wherever you would like to have SeqTrace located on your system.
 
 1. Run SeqTrace: Run seqtrace.exe to launch SeqTrace.
 
