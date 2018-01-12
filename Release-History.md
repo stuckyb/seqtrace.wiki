@@ -1,5 +1,10 @@
 # SeqTrace release history
 
+## SeqTrace 0.9.1
+
+**January 11, 2018**
+
+
 ## SeqTrace 0.9.0
 
 **January 14, 2014**
